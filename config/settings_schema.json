@@ -1619,7 +1619,7 @@
         "type": "color",
         "id": "sc_ocd_header_bg",
         "label": "Background",
-        "default": "#222222"
+        "default": "#2B2B2B"
       },
       {
         "type": "color",
@@ -1653,7 +1653,7 @@
         "type": "color",
         "id": "sc_ocd_accent",
         "label": "Icon and badge color",
-        "default": "#B5562A"
+        "default": "#FF6A1A"
       },
       {
         "type": "header",
@@ -1694,19 +1694,19 @@
         "type": "color",
         "id": "sc_ocd_fsb_bg",
         "label": "Box background",
-        "default": "#C2AE94"
+        "default": "#FFF1E8"
       },
       {
         "type": "color",
         "id": "sc_ocd_fsb_color",
         "label": "Box text",
-        "default": "#FFFFFF"
+        "default": "#2B2B2B"
       },
       {
         "type": "color",
         "id": "sc_ocd_fsb_bar",
         "label": "Progress bar",
-        "default": "#222222"
+        "default": "#FF6A1A"
       },
       {
         "type": "color",
@@ -1808,7 +1808,7 @@
         "type": "color",
         "id": "sc_ocd_cta_bg",
         "label": "Button background",
-        "default": "#222222"
+        "default": "#FF6A1A"
       },
       {
         "type": "color",
@@ -1954,7 +1954,7 @@
         "type": "color",
         "id": "sc_cu_text_color",
         "label": "Text",
-        "default": "#000000"
+        "default": "#2B2B2B"
       },
       {
         "type": "color",
@@ -1966,13 +1966,13 @@
         "type": "color",
         "id": "sc_cu_card_bg",
         "label": "Product card",
-        "default": "#F5F5F5"
+        "default": "#F6F4F1"
       },
       {
         "type": "color",
         "id": "sc_cu_button_bg",
         "label": "Button",
-        "default": "#000000"
+        "default": "#FF6A1A"
       },
       {
         "type": "color",
@@ -1984,7 +1984,7 @@
         "type": "color",
         "id": "sc_cu_star_color",
         "label": "Review stars",
-        "default": "#FFB400"
+        "default": "#FF6A1A"
       },
       {
         "type": "color",
@@ -2141,7 +2141,7 @@
         "type": "color",
         "id": "sc_pb_bg",
         "label": "Background color",
-        "default": "#F4F4F4"
+        "default": "#F6F4F1"
       },
       {
         "type": "select",
@@ -2223,7 +2223,7 @@
         "type": "color",
         "id": "sc_pb_msg_color",
         "label": "Text color",
-        "default": "#282828"
+        "default": "#2B2B2B"
       },
       {
         "type": "range",
@@ -2874,13 +2874,13 @@
         "type": "color",
         "id": "sc_fg_card_border",
         "label": "Card border and divider",
-        "default": "#dddddd"
+        "default": "#E8E3DD"
       },
       {
         "type": "color",
         "id": "sc_fg_headline_color",
         "label": "Headline",
-        "default": "#222222"
+        "default": "#2B2B2B"
       },
       {
         "type": "color",
@@ -2898,13 +2898,13 @@
         "type": "color",
         "id": "sc_fg_bar_bg",
         "label": "Bar background",
-        "default": "#ececec"
+        "default": "#E8E3DD"
       },
       {
         "type": "color",
         "id": "sc_fg_bar_fill",
         "label": "Bar fill",
-        "default": "#4a4a4a"
+        "default": "#FF6A1A"
       },
       {
         "type": "color",
@@ -2952,7 +2952,7 @@
         "type": "color",
         "id": "sc_fg_button_bg",
         "label": "Button background",
-        "default": "#222222"
+        "default": "#FF6A1A"
       },
       {
         "type": "color",
@@ -3036,7 +3036,7 @@
         "type": "color",
         "id": "sc_badges_label_bg",
         "label": "Background color",
-        "default": "#2b2b2b"
+        "default": "#FF6A1A"
       },
       {
         "type": "header",
@@ -3056,7 +3056,7 @@
         "type": "color",
         "id": "sc_badges_label2_bg",
         "label": "Background color",
-        "default": "#1e316a"
+        "default": "#2B2B2B"
       },
       {
         "type": "paragraph",
@@ -3127,7 +3127,7 @@
         "type": "color",
         "id": "sc_badges_discount_bg",
         "label": "Background color",
-        "default": "#c0392b"
+        "default": "#FF6A1A"
       }
     ]
   },
